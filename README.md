@@ -9,31 +9,31 @@ Hinweis: Dieses Projekt ist kein offizielles MANZ- oder OeJT-Produkt und ersetzt
 ## Installation
 
 ```bash
-npx skills add blueqwertz/azr-citation-skill
+npx skills add blueqwertz/azr-citation
 ```
 
 Global installieren:
 
 ```bash
-npx skills add blueqwertz/azr-citation-skill -g
+npx skills add blueqwertz/azr-citation -g
 ```
 
 Fuer alle unterstuetzten Agents installieren:
 
 ```bash
-npx skills add blueqwertz/azr-citation-skill --all
+npx skills add blueqwertz/azr-citation --all
 ```
 
 Nur bestimmte Agents installieren:
 
 ```bash
-npx skills add blueqwertz/azr-citation-skill --agent claude-code cursor opencode
+npx skills add blueqwertz/azr-citation --agent claude-code cursor opencode
 ```
 
 Verfuegbare Skills im Repository anzeigen:
 
 ```bash
-npx skills add blueqwertz/azr-citation-skill --list
+npx skills add blueqwertz/azr-citation --list
 ```
 
 ## Nutzung in Agents
@@ -67,7 +67,7 @@ Pruefe alle Literatur- und Entscheidungszitate in diesem Markdown nach AZR.
 Installiere mit:
 
 ```bash
-npx skills add blueqwertz/azr-citation-skill --agent cursor
+npx skills add blueqwertz/azr-citation --agent cursor
 ```
 
 Dann im Chat:
@@ -81,7 +81,7 @@ Use the azr-citation skill to normalize these Austrian legal citations.
 Falls deine Codex-Installation Skills ueber `skills` synchronisiert, installiere projektbezogen oder global:
 
 ```bash
-npx skills add blueqwertz/azr-citation-skill -g
+npx skills add blueqwertz/azr-citation -g
 ```
 
 Dann frage explizit nach AZR-Formatierung:
