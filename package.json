@@ -1,0 +1,19 @@
+{
+  "name": "azr-citation-skill",
+  "version": "1.0.0",
+  "description": "Agent skill for Austrian legal citations according to AZR",
+  "private": false,
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agent-skill",
+    "azr",
+    "legal-citation",
+    "austrian-law",
+    "zitieren"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blueqwertz/azr-citation-skill.git"
+  }
+}
