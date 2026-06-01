@@ -141,7 +141,7 @@ Arbeite präzise und konservativ:
 
 ### Selbstständige Werke
 
-77. Folge primär einem im Werk angegebenen Zitiervorschlag. Sonst: Autor.
+77. Orientiere dich bei im Werk angegebenen Zitiervorschlägen ausschließlich an deren bibliografischen Angaben (Autor, Titel, Jahr etc). Der Aufbau des Zitats richtet sich hingegen strikt nach den AZR-Vorgaben. Ist kein Zitiervorschlag vorhanden: Autor.
 78. Beiträge in Kommentaren oder Gemeinschaftswerken: Beitragsautor, `in`, Gemeinschaftswerk.
 79. Danach Beistrich und vollständiger Titel beim Erstzitat. Folgezitate nutzen ein kennzeichnendes erstes Hauptwort oder naheliegenden Kurztitel, nicht `aaO`.
 80. Bandangaben in römischen Zahlen ohne `Band` oder `Bd`.
