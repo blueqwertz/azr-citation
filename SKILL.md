@@ -83,7 +83,7 @@ Arbeite präzise und konservativ:
 
 ## 4. Materialien
 
-38. Regierungsvorlagen und Ausschussberichte: Nummer der Beilage ohne `Nr`, dann `Blg` plus Körperschaft, dann Session oder Gesetzgebungsperiode mit arabischer Ordnungszahl, bei konkretem Hinweis ohne Beistrich die Seite. Muster: `ErlRV 123 BlgNR 27. GP 4`; `AB 456 BlgNR 27. GP 8`.
+38. Regierungsvorlagen und Ausschussberichte: Nummer der Beilage ohne `Nr`, dann `Blg` plus Körperschaft, dann Session oder Gesetzgebungsperiode mit arabischer Ordnungszahl, bei konkretem Hinweis ohne Beistrich die Seite. Muster: `ErläutRV 123 BlgNR 27. GP 4`; `AB 456 BlgNR 27. GP 8`.
 39. Ministerialentwürfe und Initiativanträge werden mit Parlamentsfundstelle zitiert: `ME <Titel>, <Nummer>/ME <GP>. GP`; `IA <Titel>, <Nummer>/A <GP>. GP`. Erläuterungsstellen: `<Nummer>/ME <GP>. GP Erlaut <Seite>`.
 
 ## 5. Entscheidungen
